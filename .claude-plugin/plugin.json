@@ -1,0 +1,9 @@
+{
+  "name": "first-two-seconds",
+  "displayName": "First Two Seconds",
+  "version": "1.0.0",
+  "description": "Paste an ad you already have and get five different openings to test, each one you can film on a phone.",
+  "author": { "name": "Sigma Foundry LLC", "email": "support@sigmafoundry.io" },
+  "homepage": "https://sigmafoundry.io",
+  "license": "MIT"
+}
